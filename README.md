@@ -12,6 +12,31 @@
 
 Cubewise teaches eleven methods with 3D animated lessons, from the beginner method to CFOP, Roux and Yau, scans your cube and solves it in the method you are learning, with a timer and an algorithm trainer.
 
+### Learn
+
+- **Eleven methods, easiest first:** 2x2 Beginner, Ortega and CLL; 3x3 Beginner, 4-Look CFOP, Full CFOP and Roux; 4x4 Reduction and Yau; 5x5 Reduction and Yau5.
+- **Every step in 3D:** Each step shows where you are going, the moves in words or letters, every case, common mistakes, and an animation you can pause, step and turn round.
+- **Hold it like this:** Arrows before each turn, the hand and finger that make it, and the pose to hold the cube in.
+- **Every algorithm set:** All 57 OLL, 21 PLL, 41 F2L and 42 2x2 CLL cases, each with its picture and animation.
+
+### Solve my cube
+
+- **Scan, paint or mix up:** Scan your cube with the camera, tap in the colours, or mix up the virtual cube. Impossible cubes are caught with a plain-English fix.
+- **Solved in your method:** Pick the method you are learning and every instruction matches its lessons, case names included. Or ask for the shortest route.
+- **Parity, explained:** On 4x4 and 5x5 the parity cases are spotted at the moment you would meet them, with the reason and the fix.
+
+### Practise
+
+- **Virtual cube:** Swipe a sticker to turn its layer, 2x2 to 5x5.
+- **Timer:** Scrambles for every size, hold-to-start, 15-second inspection, +2 and DNF, best, Ao5 and Ao12.
+- **Algorithm trainer:** See a case, do it on your cube, check. Missed cases come back more often until they stick.
+
+### Yours
+
+- **Cheat sheets:** Every step of a method on one page: print it as a PDF, or as a card for your wallet.
+- **Your colours:** Pick the shades that match your own cube, with colour-blind symbols if you want them.
+- **Backup in one file:** Settings, lessons done, times and trainer progress in one file you save or send.
+
 ## Download the Cubewise APK
 
 - **Official download:** [torusapps.com/cubewise](https://torusapps.com/cubewise/), with the app's screens, release notes and privacy X-ray.
