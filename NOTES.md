@@ -1,3 +1,9 @@
-Cube animations now start at a quarter speed, so every turn is easy to follow. Tap the speed button under the cube, or change Animation speed in Settings, to go faster.
+Cubewise 1.0.2
 
-Android 8 or later. SHA-256 of Cubewise.apk: see the release notes page at https://customgpter.github.io/cubewise/releases.html
+- When one first-two-layers pair is left, the solver goes straight to its matching lesson instead of searching.
+- The camera scanner waits for a sharp, well-lit side and asks again if two sides look the same.
+- Both H cases have their own practice scores, and slice hints show direction and half turns.
+- Restore checks the file, shows what is in it and can roll back if it is interrupted.
+- Timer, scrambles and the paint editor fit short screens.
+
+Installs over the earlier version and keeps everything.
